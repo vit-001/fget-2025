@@ -71,7 +71,7 @@ class QtVideoWidget(QVideoWidget, BaseVideoWidget):
         self.on_video_size_changed(None)
 
     def re_open(self, url:str):
-        # print('Re-open',url)
+        print('Re-open:',url, 'at',time_format(self.media_player.position()))
         self.saved_position=self.media_player.position()
         # print(self.saved_position)
         # self.playlist.set_resolution(res,self.saved_position)
@@ -147,8 +147,11 @@ class QtVideoWidget(QVideoWidget, BaseVideoWidget):
         self.on_video_size_changed(video_size)
 
     def handleError(self):
+        # print('QtVideoWidget.handleError')
         print(self.media_player.error(), self.media_player.errorString())
-        print("Error in " + self.url + ': ' + self.media_player.errorString())
+        # print("Error in " + self.url + ': ' + self.media_player.errorString())
+        # print('Try to reload...')
+        self.re_open(self.url)
 
     def mouseDoubleClickEvent(self, *args, **kwargs):
 

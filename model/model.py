@@ -115,6 +115,7 @@ from model.site.video.simple.rahatupu import RahatupuSite
 from model.site.video.simple.anysex import AnysexSite
 from model.site.video.simple.ajax_pagination.pornone import PornoneSite
 from model.site.video.simple.usersporn import UserspornSite
+from model.site.video.simple.hcbdsm import HcbdsmSite
 
 from model.site.video.tricky.mzansiporn import MzansipornSite
 
@@ -174,7 +175,7 @@ class Model(ModelFromControllerInterface, ModelFromSiteInterface):
         self._view_manager=view_manager
         self._loader=MultiprocessLoader()
         self._site_models=[
-                            TestSite,YourpornSite,ThisvidSite,PervertiumSite, BdsmstreakSite,PunishbangSite,
+                            TestSite,HcbdsmSite, YourpornSite,ThisvidSite,PervertiumSite, BdsmstreakSite,PunishbangSite,
 
                             Space('Classic:'),SosushkaSite,RusoskaSite, SexpesterSite, GigSite, XfreehdSite, CherrygaspSite, FuqsterSite, FapnfuckSite,TrahkinoSite, TvoepornoSite, SosalkinoSite, BigtitslustSite, Strip2Site,XnxxSite,ThreemovsSite,
                             TnaflixSite,  PxpSite, WatchpornSite, SeverepornSite, Taxi69Site, EmpflixSite, NepornSite, FreeonestubeSite,PerfectgirlsSite,MorehardpornSite,W1mpSite,PornobombaSite,PornvideobbSite,XcafeSite,PornveSite,XxxTubeSite,ProstopornoSite,
